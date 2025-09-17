@@ -1,0 +1,1 @@
+# AI_trainning_EfficientNet-V2
